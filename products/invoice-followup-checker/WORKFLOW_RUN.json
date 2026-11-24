@@ -1,0 +1,84 @@
+{
+  "task_id": "7a30d675-2427-4238-974f-25d220e2b2b1",
+  "intent_id": "a9aab999-464c-42f0-811b-3f67f47326d0",
+  "payload_hash": "100fbd08e553b22d3a452fe95f8ea51873bd76a3b60a484ae2bfa68a09f8940a",
+  "research": {
+    "directory": "research/validation/market_runs/30d48507-7a3a-491f-8c3d-acc66c4c0262",
+    "idea": "Offline invoice CSV follow-up checker for small businesses: detect overdue invoices and export a review list; no payment collection or email sending"
+  },
+  "original_source_hashes": {
+    "research/ledger/v1/candidate_claim_ledger.v1.json": "46f4a9edb6b5a749fd0cac8a777084f2342d341ebd58b127ae1763ea9b94d7dc",
+    "research/validation/validate_to_build_decision_contract_v1.md": "75ad5fc7df343ba5a71c13b0359f81e9d1d0dccda9c975b121256e3ae449a7a9",
+    "tools/select_opportunity.py": "d225c9607724a031f082792506f87e029999360b58d52d603ea34e9b70571cf0",
+    "tools/validate_candidate_claim_ledger.py": "9f61bd23facbd85781cf053e659154b6a4cc6011b94046b996a43aab30540202"
+  },
+  "authority": "Owner explicitly selected any simplest local experimental product and authorized building/testing on 22 November",
+  "result": {
+    "outcome": "VERIFIED_LOCAL_ARTIFACT_CREATED",
+    "artifact": "/run/media/admin-ubuntu/WORK/WORKSTATIONS/Hermes-Earning-Project/my_agent/.runtime/artifacts/a9aab999-464c-42f0-811b-3f67f47326d0/product.zip",
+    "sha256": "25786268f43e0b8d73d4c37c4cc4677f9848e7d8e83c66f5189063efa79d4d33",
+    "files": [
+      {
+        "name": "index.html",
+        "bytes": 3254,
+        "sha256": "0875eebb9c275ac7ddf40ca80624e9da4151d5a397efb51a22180d93be708b2b"
+      },
+      {
+        "name": "core.js",
+        "bytes": 4879,
+        "sha256": "7e1e57f7ec07b9696062d7082f8a6ef2c732a41e10268e002de4dbd0522ddea9"
+      },
+      {
+        "name": "ui.js",
+        "bytes": 3888,
+        "sha256": "108756119fd368f54e07b5b157dc9eacdbf91c53d12ff92725e680f545d90cc1"
+      },
+      {
+        "name": "style.css",
+        "bytes": 4641,
+        "sha256": "5bf52d002b89724139bb7201ccf53cc8de55d8eacabbb917a36a434a5cf42f3b"
+      },
+      {
+        "name": "test_core.js",
+        "bytes": 3188,
+        "sha256": "4d4ef52a927145a1ce82e3f48e58b20f6eea34cbe19eb8c1b378713b5f5837ea"
+      },
+      {
+        "name": "README.md",
+        "bytes": 2055,
+        "sha256": "1edfe023d6163862b7f17695af861ae2891c1f94d7522ab9d34fe0dafd733a0d"
+      },
+      {
+        "name": "sample.csv",
+        "bytes": 428,
+        "sha256": "204945b1ea138d703c19e0661ae6b49cd7438421a03110f71da13064045f7c6f"
+      }
+    ],
+    "checks": [
+      "formats",
+      "no traversal",
+      "archive content hash readback"
+    ],
+    "independent_product_qa": "NOT_RUN",
+    "rights_and_buyer_acceptance": "NOT_VERIFIED",
+    "published": false,
+    "payment_received": false,
+    "package_qa": {
+      "status": "PACKAGE_TESTS_PASS",
+      "exit_code": 0,
+      "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nTAP version 13\n# Warning: disabling flag --expose_wasm due to conflicting flags\n# Subtest: exact cents and currency separation\nok 1 - exact cents and currency separation\n  ---\n  duration_ms: 13.701934\n  type: 'test'\n  ...\n# Subtest: due today, future, paid and zero not overdue\nok 2 - due today, future, paid and zero not overdue\n  ---\n  duration_ms: 0.442107\n  type: 'test'\n  ...\n# Subtest: header order supported; duplicate/missing/unknown columns rejected\nok 3 - header order supported; duplicate/missing/unknown columns rejected\n  ---\n  duration_ms: 1.237043\n  type: 'test'\n  ...\n# Subtest: quoted fields, escaped quotes, newline, BOM and CRLF\nok 4 - quoted fields, escaped quotes, newline, BOM and CRLF\n  ---\n  duration_ms: 3.016654\n  type: 'test'\n  ...\n# Subtest: malformed CSV rejected\nok 5 - malformed CSV rejected\n  ---\n  duration_ms: 1.678619\n  type: 'test'\n  ...\n# Subtest: real calendar dates including leap year\nok 6 - real calendar dates including leap year\n  ---\n  duration_ms: 0.74796\n  type: 'test'\n  ...\n# Subtest: money, paid balance, status, currency, missing names invalid\nok 7 - money, paid balance, status, currency, missing names invalid\n  ---\n  duration_ms: 1.08268\n  type: 'test'\n  ...\n# Subtest: duplicate case-insensitive identities rejected\nok 8 - duplicate case-insensitive identities rejected\n  ---\n  duration_ms: 1.018471\n  type: 'test'\n  ...\n# Subtest: unsafe spreadsheet formulas escaped and literal markup preserved\nok 9 - unsafe spreadsheet formulas escaped and literal markup preserved\n  ---\n  duration_ms: 1.014918\n  type: 'test'\n  ...\n# Subtest: limits and zero-row export\nok 10 - limits and zero-row export\n  ---\n  duration_ms: 46.505874\n  type: 'test'\n  ...\n1..10\n# tests 10\n# suites 0\n# pass 10\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 217.228069\n",
+      "isolation": "No network/home mounts; readonly app; Node heap/CPU/time/file limits",
+      "independent_product_qa": "NOT_RUN"
+    }
+  },
+  "independent_acceptance": {
+    "status": "PACKAGE_TESTS_PASS",
+    "exit_code": 0,
+    "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nTAP version 13\n# Warning: disabling flag --expose_wasm due to conflicting flags\n# Subtest: independent practical fixture: exact overdue list and currency totals\nok 1 - independent practical fixture: exact overdue list and currency totals\n  ---\n  duration_ms: 5.057091\n  type: 'test'\n  ...\n# Subtest: strict date validity and no rollover\nok 2 - strict date validity and no rollover\n  ---\n  duration_ms: 0.925827\n  type: 'test'\n  ...\n# Subtest: invalid money and inconsistent paid records fail closed\nok 3 - invalid money and inconsistent paid records fail closed\n  ---\n  duration_ms: 0.88943\n  type: 'test'\n  ...\n# Subtest: duplicate IDs including case variants do not double count\nok 4 - duplicate IDs including case variants do not double count\n  ---\n  duration_ms: 0.443546\n  type: 'test'\n  ...\n# Subtest: CSV BOM quoted commas escaped quotes and multiline fields\nok 5 - CSV BOM quoted commas escaped quotes and multiline fields\n  ---\n  duration_ms: 0.57674\n  type: 'test'\n  ...\n# Subtest: export neutralizes formula-like customer fields while preserving currencies\nok 6 - export neutralizes formula-like customer fields while preserving currencies\n  ---\n  duration_ms: 1.113887\n  type: 'test'\n  ...\n# Subtest: customer markup is treated as data by core\nok 7 - customer markup is treated as data by core\n  ---\n  duration_ms: 0.331638\n  type: 'test'\n  ...\n1..7\n# tests 7\n# suites 0\n# pass 7\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 147.479417\n",
+    "isolation": "No network/home mounts; readonly app; Node heap/CPU/time/file limits",
+    "independent_product_qa": "NOT_RUN"
+  },
+  "source_authoring": "Root coding assistant authored the exact scoped source after the bounded standalone generation call failed; real dispatcher built/checked it.",
+  "original_sources_unchanged": true,
+  "qa_harness_correction": "Expected fixture order corrected: 10 Nov is older than 15 Nov; product sorting was correct."
+}

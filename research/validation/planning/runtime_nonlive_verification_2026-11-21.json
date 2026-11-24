@@ -1,0 +1,57 @@
+{
+  "scope": "NON_LIVE_LOCAL_RUNTIME",
+  "process_restart_resume": "PASS",
+  "repeat_resume_idempotent": "PASS",
+  "task_id": "7e81940d-bb8c-4b8c-97db-2a1850874227",
+  "status": "COMPLETED",
+  "outcomes": [
+    {
+      "candidate_id": "F1",
+      "name": "Job-application pipeline and interview-prep tracker",
+      "outcome": "VALIDATE_MORE",
+      "experiment_ready": false
+    },
+    {
+      "candidate_id": "F2",
+      "name": "Travel itinerary, packing, and trip-budget workbook",
+      "outcome": "VALIDATE_MORE",
+      "experiment_ready": false
+    },
+    {
+      "candidate_id": "F3",
+      "name": "Language-learning vocabulary capture and review planner",
+      "outcome": "VALIDATE_MORE",
+      "experiment_ready": false
+    },
+    {
+      "candidate_id": "F4",
+      "name": "Creator media-kit, rate-card, usage-rights, and brand-pitch bundle",
+      "outcome": "VALIDATE_MORE",
+      "experiment_ready": false
+    },
+    {
+      "candidate_id": "F5",
+      "name": "Small-business inventory, stock-level, and reorder-alert workbook",
+      "outcome": "VALIDATE_MORE",
+      "experiment_ready": false
+    }
+  ],
+  "build_eligible_count": 0,
+  "product_build_handoff": null,
+  "effect_denied": {
+    "outcome": "DENIED",
+    "external_calls": 0,
+    "reason": "Non-live runtime: effect adapters absent"
+  },
+  "tests_passed": 32,
+  "hawkscan": "UNAVAILABLE_EXECUTABLE_NOT_INSTALLED",
+  "online_deployment": "NOT_DEPLOYED",
+  "llm_or_connector_execution": "NOT_IMPLEMENTED",
+  "original_source_hashes_match": false,
+  "authorized_original_files_changed": [
+    "my_agent/.gitignore",
+    "my_agent/README.md"
+  ],
+  "canonical_existing_research_ledger_hashes_match": true,
+  "persistent_checkpoint": "runtime_current_checkpoint_2026-11-21.json"
+}

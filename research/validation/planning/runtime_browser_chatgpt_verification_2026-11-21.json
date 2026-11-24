@@ -1,0 +1,28 @@
+{
+  "scope": "LOCAL_OWNER_AUTHENTICATED_NON_LIVE_RUNTIME",
+  "tests_passed": 41,
+  "chatgpt_auth": "codex login status confirmed ChatGPT",
+  "separate_api_key_used": false,
+  "codex_smoke_response": "PASS",
+  "real_browser_login": "PASS",
+  "real_browser_task_execution": "PASS",
+  "real_browser_source_search": "PASS",
+  "real_browser_model_response": "PASS",
+  "source_reference_match": "contract line12 matched actual saved source",
+  "external_effect_adapters": "ABSENT",
+  "online_hosting": "NOT_DEPLOYED",
+  "computer_must_remain_on": true,
+  "hawkscan": "BLOCKED_EXECUTABLE_UNAVAILABLE",
+  "canonical_existing_research_unchanged": true,
+  "authorized_existing_files_modified": [
+    "my_agent/.gitignore",
+    "my_agent/README.md"
+  ],
+  "proof": "/tmp/hermes-chatgpt-runtime-proof.jpg",
+  "limitations": [
+    "Model answers are unverified explanations",
+    "No autonomous market research/build/publish adapters",
+    "No cloud authentication/storage/backup qualification",
+    "No token-cost or unlimited-usage guarantee"
+  ]
+}

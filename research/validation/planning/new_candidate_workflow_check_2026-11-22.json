@@ -1,0 +1,38 @@
+{
+  "status": "REAL_SAVED_RESEARCH_TO_NEW_CANDIDATE_ASSESSMENT_VERIFIED",
+  "operation_task": "fc9e7675-afb5-4a14-baf4-f206a45cb751",
+  "new_candidates": [
+    {
+      "id": "R-daa15d9736ef44",
+      "name": "Customer billing portal with instant payment, as advertised by Chaser. Consider if buyers pay for this workflow and integration and support costs fit the price.",
+      "outcome": "VALIDATE_MORE"
+    },
+    {
+      "id": "R-2705e7290dae95",
+      "name": "Ready-made digital files sold as Etsy instant downloads. Consider if a specific small-business file has documented purchases at a viable price.",
+      "outcome": "VALIDATE_MORE"
+    },
+    {
+      "id": "R-cccaed92648e36",
+      "name": "Made-to-order digital files sold on Etsy. Consider if documented buyer prices cover customization and support time.",
+      "outcome": "VALIDATE_MORE"
+    }
+  ],
+  "unqualified_build_blocked": true,
+  "validation_plan": {
+    "candidate_id": "R-daa15d9736ef44",
+    "candidate_scope": "Customer billing portal with instant payment, as advertised by Chaser. Consider if buyers pay for this workflow and integration and support costs fit the price.",
+    "status": "DRAFT_UNAPPROVED",
+    "purpose": "Check real buyer problem, differentiated need and willingness to pay",
+    "required_before_execution": [
+      "Narrow buyer segment and exact offer",
+      "Candidate-specific measures and pass/fail rules",
+      "Owner-approved outreach, privacy, price/refund terms and eligible payment route"
+    ],
+    "live_actions_authorized": false,
+    "experiment_result": "NOT_RUN"
+  },
+  "original_sources_unchanged": true,
+  "regression_tests": 70,
+  "security_scan": "UNAVAILABLE"
+}

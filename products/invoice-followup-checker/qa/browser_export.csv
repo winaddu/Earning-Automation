@@ -1,0 +1,5 @@
+invoice_id,customer,due_date,amount_due,currency,status,days_overdue
+INV-108,Customer H,2026-10-31,75.00,INR,unpaid,22
+INV-101,"Studio A, Design",2026-11-01,250.00,USD,unpaid,21
+INV-102,Workshop B,2026-11-15,1250.50,INR,partial,7
+INV-106,Customer F,2026-11-20,49.95,USD,partial,2

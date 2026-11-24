@@ -1,0 +1,61 @@
+{
+  "idea": "Inventory/reorder workbook \u2014 provisional research test, not owner product selection",
+  "created_at": "2026-11-21T22:50:38.373383+00:00",
+  "sources": [
+    {
+      "url": "https://www.sortly.com/pricing/",
+      "retrieved_at": "2026-11-21T22:50:38.028637+00:00",
+      "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+      "http_status": 200,
+      "publication_date": "UNKNOWN",
+      "independent_claim_review": "NOT_RUN",
+      "body_sha256": "ff87806a7e72213c72ac960f82a9c4b6ef7c78b9112ebbf5dd67193082829905",
+      "text_sha256": "a514436e3960559d836ddf73e9f2fadd948f7dc53eb5982b9d3a7788c5f2bdef",
+      "category": "competition",
+      "id": "S1"
+    },
+    {
+      "url": "https://gumroad.com/help/article/282-how-do-purchases-work-for-my-customers",
+      "retrieved_at": "2026-11-21T22:50:38.361568+00:00",
+      "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+      "http_status": 200,
+      "publication_date": "UNKNOWN",
+      "independent_claim_review": "NOT_RUN",
+      "body_sha256": "1f8299039d93d659e3c777bdb2798c9c7a152c602677983e1ba817b52b2825b6",
+      "text_sha256": "53b2484d3a69e54c2223197bdc055248bc7aaeeac316c3ce757996d0c27db560",
+      "category": "selling_route",
+      "id": "S2"
+    }
+  ],
+  "observations": [
+    {
+      "source_id": "S1",
+      "category": "competition",
+      "excerpt": null,
+      "finding": "",
+      "status": "NEEDS_SOURCE_REVIEW"
+    },
+    {
+      "source_id": "S2",
+      "category": "selling_route",
+      "excerpt": null,
+      "finding": "",
+      "status": "NEEDS_SOURCE_REVIEW"
+    }
+  ],
+  "missing_reviewed_categories": [
+    "competition",
+    "cost",
+    "demand",
+    "price",
+    "selling_route"
+  ],
+  "outcome": "VALIDATE_MORE",
+  "build_handoff": null,
+  "external_actions_enabled": false,
+  "blockers": [
+    "Captured pages and exact quotes do not prove buyer demand, sales or profit.",
+    "Independent claim review and the canonical decision gates still required.",
+    "No product selection, build or launch authority is granted."
+  ]
+}

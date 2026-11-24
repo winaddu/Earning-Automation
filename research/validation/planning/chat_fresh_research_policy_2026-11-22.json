@@ -1,0 +1,15 @@
+{
+  "owner_requirement": "Normal chat, one send button; every question starts fresh research, old results remain historical context",
+  "implemented": "Dashboard auto mode always routes to new discovery and capture, no cached-result shortcut",
+  "verification": [
+    "51 tests passed",
+    "Same chat question submitted twice in HTTP regression test caused two discovery and two capture calls",
+    "Updated one-button UI read back in owner browser"
+  ],
+  "limitations": [
+    "Post-change fresh-search policy verified with deterministic HTTP test; not another live market run",
+    "Fresh retrieval does not prove source publication recency, buyer demand or profit",
+    "HawkScan unavailable"
+  ],
+  "screenshot": "/tmp/hermes-normal-chat-fresh-research.jpg"
+}

@@ -1,0 +1,124 @@
+{
+  "idea": "Offline invoice CSV follow-up checker for small businesses: detect overdue invoices and export a review list; no payment collection or email sending",
+  "created_at": "2026-11-22T04:47:08.795064+00:00",
+  "sources": [
+    {
+      "url": "https://www.gov.uk/government/publications/late-payments-research-impact-on-the-uk-economy",
+      "retrieved_at": "2026-11-22T04:47:06.596487+00:00",
+      "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+      "http_status": 200,
+      "publication_date": "UNKNOWN",
+      "independent_claim_review": "NOT_RUN",
+      "body_sha256": "4e5441de0d56716a1aef56740186f87bdf9f606011cbf811340664022a796b3d",
+      "text_sha256": "d963fc990adcda55e2b4b97ebd4d7e0e133511aaabcd768de505c9ce8cdeeebd",
+      "category": "demand",
+      "id": "S1"
+    },
+    {
+      "url": "https://help.chaserhq.com/chase-import-csv-uploader",
+      "retrieved_at": "2026-11-22T04:47:07.701499+00:00",
+      "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+      "http_status": 200,
+      "publication_date": "UNKNOWN",
+      "independent_claim_review": "NOT_RUN",
+      "body_sha256": "123de94860d578ccc52d5f4ab082a80bb700db5ccffe6aa42fe09700af3124a4",
+      "text_sha256": "3d9bafbe51ef07650b22805e1a0db7e145efffbc73ed8ed5beb42a16f8ace8f4",
+      "category": "competition",
+      "id": "S2"
+    },
+    {
+      "url": "https://www.chaserhq.com/chaser-pricing",
+      "retrieved_at": "2026-11-22T04:47:08.639152+00:00",
+      "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+      "http_status": 200,
+      "publication_date": "UNKNOWN",
+      "independent_claim_review": "NOT_RUN",
+      "body_sha256": "f52c3cc8eb971c71bb72cfd29390e5a45c4b21ad65a3580faeff3d8d2719693b",
+      "text_sha256": "20bf081d062ccb72bf2e23e480de1258de5b3b2cb7df8ebdaf1c20d5be2388e7",
+      "category": "price",
+      "id": "S3"
+    },
+    {
+      "url": "https://gumroad.com/pricing",
+      "retrieved_at": "2026-11-22T04:47:08.781861+00:00",
+      "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+      "http_status": 200,
+      "publication_date": "UNKNOWN",
+      "independent_claim_review": "NOT_RUN",
+      "body_sha256": "b69faeb1c42c87bc988fd3e77e26c6f631da0af96defa7294b5ef1de1ad00f73",
+      "text_sha256": "f9cb381ef2b9e82e47c4eeb003411e8a9acf77263d5e48eda29620947de7cc1d",
+      "category": "selling_route",
+      "id": "S4"
+    }
+  ],
+  "observations": [
+    {
+      "source_id": "S1",
+      "category": "demand",
+      "excerpt": null,
+      "finding": "",
+      "status": "NEEDS_SOURCE_REVIEW"
+    },
+    {
+      "source_id": "S2",
+      "category": "competition",
+      "excerpt": null,
+      "finding": "",
+      "status": "NEEDS_SOURCE_REVIEW"
+    },
+    {
+      "source_id": "S3",
+      "category": "price",
+      "excerpt": null,
+      "finding": "",
+      "status": "NEEDS_SOURCE_REVIEW"
+    },
+    {
+      "source_id": "S4",
+      "category": "selling_route",
+      "excerpt": null,
+      "finding": "",
+      "status": "NEEDS_SOURCE_REVIEW"
+    }
+  ],
+  "source_excerpts": [
+    {
+      "path": "https://www.gov.uk/government/publications/late-payments-research-impact-on-the-uk-economy",
+      "line": 1,
+      "text": "Late payments research: impact on the UK economy - GOV.UK\nCookies on GOV.UK\nWe use some essential cookies to make this website work.\nWe\u2019d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services.\nWe also use cookies set by other sites to help us deliver content from their services.\nYou have accepted additional cookies.\nYou can\nchange your cookie settings\nat any time.\nYou have rejected additional cookies.\nYou can\nchange your cookie settings\nLate payments research: impact on the UK economy\nThis research estimates the total economic cost of late payments and their impact on the UK economy.\nGet emails about this page\nLate payments research: estimating the economic cost of late payments and their impact on the UK economy\nLate payments research: infographic\na quantitative survey of businesses affected by late payments, asking how late payments impacts their day-to-day operations and the mitigating actions they might take\neconometric analysis of secondary data to assess the impact of late payments on business outcomes, like survival and investment\na quantification exercise which combines findings from the quantitative survey and econometric analysis and estimates the total economic cost for UK businesses and the wider economy\nSign up for emails or print this page\nGet emails about this page\nCollection\nLate payments research"
+    },
+    {
+      "path": "https://help.chaserhq.com/chase-import-csv-uploader",
+      "line": 1,
+      "text": "Check your inbox for a confirmation email. Once it arrives, follow the link to create your password and log in to Chaser.\nMap your data fields to match key data points like Customers, Invoices, and Credit Notes.\nInvoices\nCustomers\n(e.g. Customer name, email address, First name, Last name, Currency, Mobile Number etc.).\nYou can also upload additional data, including Credit Notes, Payments, Additional Contacts, and Invoice PDFs.\nInvoices\nWhen you upload invoices, Chaser tracks updates to key fields, such as the amount due and amount paid.\n, you upload an invoice list containing\n\u00a31,000.00\n\u00a30.00\n, you upload an updated invoice list, again including\n\u00a3600.00\n\u00a3400.00\nChaser recognises the invoice and updates the record to reflect the new due amount and payment.\nHowever, if you upload an updated invoice list on\nCustomers\nChaser also tracks updates to customer records when you upload new data.\n, you upload a customer list that includes\nHowever, if you upload an updated customer list on\n, Chaser will keep the existing data for that customer unchanged.\nAlongside invoices and customers, you can also upload:\nChaser archives paid invoices after 90 days\nDownload invoices in PDF format from your system and ensure the file name matches: InvoiceID (column 1 in the invoice.csv spreadsheet)."
+    },
+    {
+      "path": "https://www.chaserhq.com/chaser-pricing",
+      "line": 1,
+      "text": "Payment chasing email reminders\nProvide your customers with a customer billing portal, where they can monitor their accounts payable and pay you instantly.\nCustomer stories\nPayment chasing email reminders\nProvide your customers with a customer billing portal, where they can monitor their accounts payable and pay you instantly.\nCustomer stories\nPayment chasing email reminders\nProvide your customers with a customer billing portal, where they can monitor their accounts payable and pay you instantly.\nCustomer stories\nPayment chasing email reminders\nProvide your customers with a customer billing portal, where they can monitor their accounts payable and pay you instantly.\nCustomer stories\n\u00a3\n$\n\u20ac\n$\n\u00a3\n\u00a3  240\n$\n$  312\n$\n$  312\n\u20ac\nLearn how you and your clients can automate overdue invoice reminders, accelerate payments, and gain clearer visibility over incoming cash."
+    },
+    {
+      "path": "https://gumroad.com/pricing",
+      "line": 1,
+      "text": "Gumroad pricing: 10% + 50\u00a2 direct, 30% via Discover\n10.1K\nDiscover\nBlog\nPricing\nFeatures\nAbout\nGumclaw\nLog in\nStart selling\n10% + $0.50\nPer transaction for all sales through your profile or direct links to your customers.\nPer transaction when new customers find and buy from you through our discover marketplace.\nSince January 1, 2025, Gumroad handles ALL your tax obligations. Yes, you read that right \u2013 we manage sales tax collection and remittance worldwide.\nOutside of physical goods, things like illegal or illicit goods or services, securities & financial instruments, credit repair, gambling & lotteries, harassment & extremist content, copyright infringement & piracy, or obscene or adult content are not permitted on Gumroad. A full list can be found\nUnlike other platforms, Gumroad doesn't charge you a monthly fee. Instead, our fees are deducted as a small percentage of every sale, so we only make money when you do.\nGumroad is your merchant of record, which means we automatically handle all sales tax collection and remittance worldwide. You don't need to manage any tax settings or applications - we take care of everything.\nWhat about international sales?\nWe'll handle all tax obligations for your global sales automatically. You don't need to worry about VAT, GST, or any other international tax requirements.\nWhat happens to my tax collection settings?\nAll tax settings will be automatically disabled in your dashboard. This includes both the state tax settings in your creator profile and any product-specific tax settings. You won't need to manage these anymore since we'll handle all tax collection automatically.\nWe collect taxes in regions where we have tax obligations as a merchant of record. This varies by location, and we automatically handle the appropriate tax collection for each sale.\nSome creators may have an obligation to file sales tax (or other indirect tax) returns already, and will need to report their sales on Gumroad as \"sales to other retailers for purposes of resale\", which are not taxable. To justify this treatment to your tax authority, you will need to download and save\nSmall Bets"
+    }
+  ],
+  "discovery": {
+    "status": "OWNER_SUPPLIED_URLS"
+  },
+  "missing_reviewed_categories": [
+    "competition",
+    "cost",
+    "demand",
+    "price",
+    "selling_route"
+  ],
+  "outcome": "VALIDATE_MORE",
+  "build_handoff": null,
+  "external_actions_enabled": false,
+  "blockers": [
+    "Captured pages and exact quotes do not prove buyer demand, sales or profit.",
+    "Independent claim review and the canonical decision gates still required.",
+    "No product selection, build or launch authority is granted."
+  ]
+}

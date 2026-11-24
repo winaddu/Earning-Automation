@@ -1,0 +1,10 @@
+{
+  "artifact": "agentic_ai_build_documentation_pack_v3_3.md",
+  "classification": "NON_CANONICAL_OWNER_REVIEW",
+  "sha256": "df465b403f8c0253a6326a126458aab7246300c76786a2fe031f8868737a1c39",
+  "bytes": 48245,
+  "predecessor": "agentic_ai_build_documentation_pack_v3_2.md",
+  "review": "INDEPENDENT_DOCUMENTATION_PASS_COUNCIL_PENDING",
+  "commercial_tests": "NOT_RUN",
+  "review_record": "agentic_ai_documentation_v3_3_review.md"
+}

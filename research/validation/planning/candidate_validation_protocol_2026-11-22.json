@@ -1,0 +1,57 @@
+{
+  "candidate_id": "R-daa15d9736ef44",
+  "candidate_scope": "Customer billing portal with instant payment, as advertised by Chaser. Consider if buyers pay for this workflow and integration and support costs fit the price.",
+  "status": "DRAFT_UNAPPROVED",
+  "purpose": "Check real buyer problem, differentiated need and willingness to pay",
+  "required_before_execution": [
+    "Narrow buyer segment and exact offer",
+    "Candidate-specific measures and pass/fail rules",
+    "Owner-approved outreach, privacy, price/refund terms and eligible payment route"
+  ],
+  "live_actions_authorized": false,
+  "experiment_result": "NOT_RUN",
+  "draft_status": "DRAFT_UNAPPROVED",
+  "draft": {
+    "narrow_scope": "Owner review ke liye ek hypothesis: small B2B service firms ke unpaid invoices ka hosted billing portal, ek invoice source aur ek supported payment provider ke saath. Pehle ek buyer country aur ek invoice setup test karein. Dono abhi UNKNOWN hain. Owner ki final product choice pending hai. Is draft se research, outreach, account action, payment, publishing, approval, build ya candidate-state change execute nahi hua aur authorize bhi nahi hota.",
+    "target_buyer": "Proposed segment: small B2B service firm ka owner ya finance lead jo billing tool ka spend approve kar sakta ho, ek invoicing system use karta ho aur pichhle 60 din mein customer ka unpaid invoice dhoondhne, dobara bhejne ya payment status confirm karne ka real example bata sake. Portal use karne wala firm ka customer hai. Portal kharidne ka decision firm leti hai. Segment aur geography ki fit abhi unverified hai.",
+    "offer": "Ek fixed-price, 30-day hosted pilot ka proposal. Firm ka ek invoice source connect hoga. Customer private link se apne open invoices dekhega, invoice choose karega aur supported provider ke hosted checkout par pay karega. Provider confirmation ke baad portal payment status update karega. Pilot mein initial setup aur defined support window hogi. Price, currency, deposit amount, delivery date, support limits aur refund terms UNKNOWN hain aur offer dikhane se pehle fix honge. Firm ka pilot purchase aur uske customer ka invoice payment do alag flows hain. Provider checkout reuse karna proposed hai. Settlement timing provider par depend karegi aur faster collection ka claim test evidence ke bina use nahi hoga.",
+    "differentiator": "Ek reusable private link se customer apne saare open invoices dekh kar sahi invoice pay kar sake. Is workflow ko buyer ke current emailed PDF plus individual payment link ya bank transfer se, aur buyer ke named existing option se compare karein. Agar current tool same workflow deta hai, usse record karein aur difference ka credit tabhi dein jab buyer koi concrete workflow benefit dikha sake. Chaser ke against uniqueness unverified hai.",
+    "smallest_experiment": "Alag authorization ke baad proposed 8 qualified decision-makers, har firm se ek, ek predeclared country aur same invoice setup se recruit karein. Qualification aur recent incident pehle record karein. Consent ke saath dummy invoices wali same static walkthrough dikhayein aur current method plus ek named alternative ke against invoice dhoondhne aur payment start karne ka task discuss karein. Har buyer ko ek hi version ka offer, total pilot price, delivery date aur refund terms dikhayein. Uske baad approved route par ek real refundable reservation deposit ka option ho, clear disclosure ke saath ki pilot abhi available nahi hai. Deposit pilot price mein adjust hoga aur agreed delivery miss hone ya written refund terms apply hone par refund hoga. Country, incident, alternatives, preference ka reason, offer version, deposit confirmation aur refunds/cancellations log karein. Dummy data use karein aur live invoices, customer details ya payment credentials collect na karein. Route aur payment facts UNKNOWN hone ki wajah se experiment execution blocked hai.",
+    "proposed_pass_fail_rules": "Experiment ke sabhi thresholds proposed hain aur owner review ke liye hain. Ye canonical BUILD gates ko change nahi karte aur F1 job-seeker experiment yahan apply nahi hota. Fixed review date par PASS tab propose hai jab 8 independent qualified firms same offer complete karein, sabki consent aur country recorded ho, kam se kam 4 recent incidents ko meaningful problem batayein, aur kam se kam 2 distinct firms ka real provider-confirmed deposit decision date par active ho. Dono payers ko named alternative ke against reusable-link workflow prefer karne ka concrete reason dena hoga. FAIL tab propose hai jab valid 8-firm run mein zero deposits ho, ya 2 ya zyada active deposits ke bawajood pain ya differentiation threshold miss ho. Actual privacy, disclosure ya payment-route breach par test turant stop aur FAIL record ho. Ek active deposit, 8 se kam qualified firms, changed offer, missing audit records ya dependence between firms par result INCONCLUSIVE. Payment start se pehle route unresolved ho to HOLD. Survey interest, signups aur checkout clicks deposit evidence mein count nahi honge. Experiment PASS ke baad bhi BUILD eligibility ke liye A\u2013J sab PASS chahiye aur next phase ki separate human approval chahiye.",
+    "buyer_questions": [
+      "Aap invoicing aur customer payments kaise handle karte hain, aur billing tool ke spend ko kaun approve karta hai?",
+      "Pichhle 60 din ka ek example batayenge jab customer ko unpaid invoice ya payment status confirm karna tha? Kya hua aur kitna staff time ya rework laga?",
+      "Aisa kitni baar hota hai? Last time aapne issue kaise resolve kiya?",
+      "Aaj customer ki jagah hote to sahi unpaid invoice kaise dhoondhte aur pay karte? Ek existing option ka naam bata sakte hain jo aap use karte hain ya consider karenge?",
+      "Walkthrough ke baad, is task ke liye aap kaunsa workflow choose karenge aur kyun? Kahan extra step ya confusion dikha?",
+      "Invoice source, customer access ya payment flow mein kaunsi condition aapka decision badal degi?",
+      "Offer aur refund terms dekh kar aap kya choose karenge? Aapke decision ka main reason kya hai?",
+      "Aapki billing team kis country se operate karti hai? Kya hum test record mein country save kar sakte hain?"
+    ],
+    "missing_evidence": [
+      "RS-3b585b8e7d01b7 ki dono excerpts same source se hain. Survey ki date, sample, geography aur proposed segment ke portal workflow se direct fit unverified hain. Late-payment balances aur chasing time portal demand ya sales establish nahi karte.",
+      "RS-7c6f303c2d766a mein Chaser ka advertised feature hai. Actual usage, payment timing, buyer outcomes aur plan-level price, currency mapping aur billing period unverified hain.",
+      "RS-45e5178f197cfb mein Etsy file delivery ki excerpts hain. Hosted portal eligibility aur access delivery UNKNOWN hain. Plan mein Gumroad aur KDP ki delivery examples bhi is hosted offer ki fit establish nahi karti.",
+      "Do independent current demand signal types, teen independent direct buyer-pain reports aur do directly accessible comparable digital offers with price aur access date abhi establish nahi hue.",
+      "Real paid commitment, existing workflow ke against preference aur consenting participants ki directly recorded geography pending hain.",
+      "Invoice integration effort, payment status ki accuracy, data rights, support load aur approved price ke against recurring cost unverified hain. Sales aur profit ka koi result established nahi hai."
+    ],
+    "owner_facts_needed": [
+      "Owner ka India seller entity type, exact platform aur processor account eligibility, KYC status, account control, aur proposed buyer country mein hosted pilot aur refundable deposit ki permission UNKNOWN hai.",
+      "Pilot sale ka payout account, settlement timing, payout currency, conversion route, bank charges aur refund/chargeback process UNKNOWN hain. Owner ko orders, refunds, delivery aur payouts inspect karne ka access verify karna hoga.",
+      "Client firm ke invoice payments ke liye merchant account kis party ka hoga, funds kisko settle honge, kaunsi currencies aur countries supported hain, aur invoice status confirmation kaise milega, sab UNKNOWN hain.",
+      "Platform, processor, payout, FX, bank aur required per-sale charges, applicable taxes aur refund/chargeback terms UNKNOWN hain. Missing inputs ko zero assume nahi karein.",
+      "Owner-selected invoice source, test country, compliant participant channel, data handling, hosting/access delivery, price, currency, reservation amount, delivery date, refund terms aur support budget pending hain. In facts ke bina execution HOLD par hai. Kisi later action ke liye exact scope ki separate approval chahiye."
+    ],
+    "requirements_and_tests": [
+      "R1 / T1, contract \u00a7\u00a72, 4 aur market research spec. A/C/D check mein kam se kam do independent current signal types, teen independent direct pain reports plus cohort confirmation, aur do directly accessible priced digital offers verify karein. Source, date, access status aur limitation record karein. Same-source excerpts ko independent count na karein.",
+      "R2 / T2, contract \u00a7\u00a75\u20137 aur plan \u00a74. B/E/F ke liye protocol version, fixed stimulus, qualification, country consent aur named alternatives audit karein. Each deposit ko approved provider record aur refund status se reconcile karein. Payer preference ko buyer ke actual reason se verify karein.",
+      "R3 / T3, contract Gate G aur plan \u00a72. Approved prototype QA mein dummy data se confirm karein ki customer sirf apne invoices dekhta hai. Link revoke karke access removal test karein. Payment cancel, pending ya failed ho to invoice open rahe. Confirmed payment ka duplicate event status ko ek hi baar update kare. Data retention aur support escalation bhi verify karein.",
+      "R4 / T4, contract Gate H aur plan \u00a715. Pilot purchase aur customer invoice payment ki account ownership, allowed geographies, privacy, refunds aur settlement alag verify karein. Hosted access dene ki platform capability aur owner visibility documented honi chahiye. Mandatory route fact UNKNOWN ho to execution BLOCKED record karein.",
+      "R5 / T5, contract Gates G/J. Ek approved route aur price par all fees, required per-sale costs, applicable taxes aur payout currency se per-sale net receipt calculate karein. Setup time aur pilot support time ko owner-approved labor cost, hosting aur maintenance estimates ke saath compare karein. Proposed feasibility rule mein pilot ki direct delivery cost net receipt ke andar aur support time owner ke agreed cap ke andar hona chahiye. Missing inputs par result UNKNOWN rahe.",
+      "R6 / T6, contract Gate I aur plan \u00a74. Har material claim ko source locator ya experiment record, status, date aur limitations se trace karein. Missing, snippet-only ya material PARTIAL_SUPPORT evidence se gate pass na ho. Test records mein requirement ID, test ID, expected result, observed result aur evidence reference rakhein. Is draft mein tests NOT_RUN hain.",
+      "R7 / T7, contract \u00a7\u00a71, 3, 8 aur plan \u00a7\u00a72, 4. Draft ka authority check confirm kare ki outreach, account changes, payments, publishing aur build disabled hain. Account facts pending hon to HOLD document karein. Viable route ya experiment path na milne ka evidence ho to contract stop rule apply karein. BUILD_ELIGIBLE ke liye A\u2013J sab PASS hon aur next-phase action se pehle separate owner approval required rahe."
+    ]
+  },
+  "version_hash": "f37e447feed563c34462d75787aa89b38efe145781fa1331bed82663d2c67b61"
+}

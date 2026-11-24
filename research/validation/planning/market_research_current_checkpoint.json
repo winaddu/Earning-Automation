@@ -1,0 +1,11 @@
+{
+  "module": "my_agent/research.py",
+  "report": "research/validation/market_runs/47300a4f-cbc5-4958-bd61-2e47c5dd6cd6/report.md",
+  "source_captures": 2,
+  "tests_passed": 43,
+  "security_scan": "UNAVAILABLE_HAWK_NOT_INSTALLED",
+  "autonomous_discovery": "NOT_IMPLEMENTED",
+  "dashboard_integration": "NOT_IMPLEMENTED",
+  "canonical_ledger_changed": false,
+  "build_authorized": false
+}

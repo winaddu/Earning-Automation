@@ -1,0 +1,21 @@
+{
+  "purpose": "Internal agent-builder component verification; not a selected commercial product",
+  "generation": "RETURNED_STRUCTURED_FILES",
+  "package_qa": {
+    "status": "PACKAGE_TESTS_PASS",
+    "exit_code": 0,
+    "output": "test_negative_values_raise_value_error (test_app.ReorderQuantityTests.test_negative_values_raise_value_error) ... ok\ntest_stock_at_or_above_minimum_returns_zero (test_app.ReorderQuantityTests.test_stock_at_or_above_minimum_returns_zero) ... ok\ntest_stock_below_minimum_reorders_to_target (test_app.ReorderQuantityTests.test_stock_below_minimum_reorders_to_target) ... ok\ntest_target_below_minimum_raises_regardless_of_stock (test_app.ReorderQuantityTests.test_target_below_minimum_raises_regardless_of_stock) ... ok\ntest_target_can_equal_minimum (test_app.ReorderQuantityTests.test_target_can_equal_minimum) ... ok\ntest_zero_minimum_disables_reordering (test_app.ReorderQuantityTests.test_zero_minimum_disables_reordering) ... ok\ntest_zero_stock_reorders_to_target (test_app.ReorderQuantityTests.test_zero_stock_reorders_to_target) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.001s\n\nOK\n",
+    "isolation": "No network, no home mounts, readonly project, resource limits",
+    "independent_product_qa": "NOT_RUN"
+  },
+  "outcome": "VERIFIED_LOCAL_ARTIFACT_CREATED",
+  "files": [
+    "app.py",
+    "test_app.py",
+    "README.md"
+  ],
+  "artifact_retained": false,
+  "regression_tests_passed": 68,
+  "commercial_product_selected": false,
+  "security_scan": "UNAVAILABLE_HAWK_NOT_INSTALLED"
+}

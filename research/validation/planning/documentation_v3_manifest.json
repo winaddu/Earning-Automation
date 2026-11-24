@@ -1,0 +1,14 @@
+{
+  "classification": "NON_CANONICAL_PLANNING",
+  "runtime_tests": "NOT_RUN",
+  "files": {
+    "agentic_ai_build_documentation_pack_v3.md": {
+      "sha256": "c74ca722f97b843b3b7aa4a234f2743e62aebcc0ada2c5e5a38d3caf58b57896",
+      "bytes": 21828
+    },
+    "agentic_ai_blueprint_v2_reference.md": {
+      "sha256": "cb91128e415aa27160dda8ced15ae96585942516f49bad310649a8e7a7a62030",
+      "bytes": 20552
+    }
+  }
+}

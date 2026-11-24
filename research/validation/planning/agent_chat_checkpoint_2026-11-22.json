@@ -1,0 +1,20 @@
+{
+  "status": "LOCAL_CHAT_BROWSER_VERIFIED",
+  "tests_passed": 48,
+  "verified": [
+    "Main conversational interface",
+    "Persistent owner/assistant messages",
+    "Source-backed answer from latest research returned in actual browser"
+  ],
+  "implemented": [
+    "Explicit research command routes to discovery, capture and model explanation",
+    "Discussion reads recent conversation and latest report"
+  ],
+  "limitations": [
+    "Full agent research-to-explanation path not yet exercised in browser",
+    "No independent claim verification",
+    "No product build/payment/posting/delivery adapters",
+    "HawkScan unavailable"
+  ],
+  "screenshot": "/tmp/hermes-agent-chat-working.jpg"
+}

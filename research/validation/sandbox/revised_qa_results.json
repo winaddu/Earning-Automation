@@ -1,0 +1,36 @@
+{
+  "names": [
+    "Instructions",
+    "Inventory",
+    "Dashboard"
+  ],
+  "formula_ok": 60,
+  "formula_total": 61,
+  "boundary_ok": 8,
+  "boundary_total": 7,
+  "errors": [],
+  "workflow": true,
+  "style_ok": false,
+  "widths": [
+    1799,
+    3600,
+    2201,
+    1499,
+    2201,
+    2401,
+    2101,
+    1900,
+    1699,
+    1799,
+    1198,
+    1699,
+    1900,
+    1900,
+    1699,
+    2201,
+    1900,
+    2600
+  ],
+  "save_reopen": true,
+  "qa_copy": "/run/media/admin-ubuntu/BA7ECE347ECDE969/WORKSTATIONS/Hermes-Earning-Project/research/validation/sandbox/inventory_reorder_sandbox_prototype_revised_qa_copy.xlsx"
+}

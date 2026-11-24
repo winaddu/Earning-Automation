@@ -1,0 +1,43 @@
+{
+  "result": "LOCAL_PRODUCT_BUILD_READY",
+  "product": "Invoice Follow-up Checker",
+  "research_sources_captured": 4,
+  "workflow_evidence": "WORKFLOW_RUN.json",
+  "package": "Invoice-Followup-Checker-v1.0.zip",
+  "sha256": "25786268f43e0b8d73d4c37c4cc4677f9848e7d8e83c66f5189063efa79d4d33",
+  "verified": [
+    "Project rules/manifest attachment",
+    "Research capture",
+    "Separate new candidate assessment",
+    "Explicit internal experimental authority",
+    "Exact source payload approval and dispatch",
+    "Archive content/hash readback",
+    "10 product package tests",
+    "7 separately authored acceptance tests",
+    "Actual browser local file input/example analysis",
+    "Actual downloaded CSV contents",
+    "Invalid dates blocked",
+    "Stale download invalidation",
+    "Customer markup rendered literally",
+    "Clear really empties CSV memory",
+    "Owner workspace ZIP download hash"
+  ],
+  "practical_result": {
+    "dataset": "8 synthetic invoices",
+    "overdue": 4,
+    "USD": "299.95",
+    "INR": "1325.50"
+  },
+  "not_claimed": [
+    "Real buyer experiment",
+    "Passed commercial gates",
+    "Market demand/profit",
+    "Public launch/sales",
+    "HawkScan pass",
+    "Direct file:// browser automation verification"
+  ],
+  "canonical_sources_unchanged": true,
+  "source_generation_recovery": "Root coding assistant authored the exact scoped source after the bounded standalone generation call failed; real dispatcher built/checked it.",
+  "security_scan": "UNAVAILABLE_HAWK_NOT_INSTALLED",
+  "offline_file_test": "Browser security policy disallowed file protocol; no bypass attempted; HTTP local product verified"
+}

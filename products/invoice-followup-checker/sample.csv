@@ -1,0 +1,9 @@
+invoice_id,customer,due_date,amount_due,currency,status
+INV-101,"Studio A, Design",2026-11-01,250.00,USD,unpaid
+INV-102,Workshop B,2026-11-15,1250.50,INR,partial
+INV-103,Customer C,2026-11-03,0,USD,paid
+INV-104,Customer D,2026-11-22,100,USD,unpaid
+INV-105,Customer E,2026-12-01,500,INR,unpaid
+INV-106,Customer F,2026-11-20,49.95,USD,partial
+INV-107,Customer G,2026-11-05,0,USD,unpaid
+INV-108,Customer H,2026-10-31,75,INR,unpaid

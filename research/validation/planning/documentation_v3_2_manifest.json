@@ -1,0 +1,9 @@
+{
+  "classification": "NON_CANONICAL_OWNER_SCOPE_CLARIFICATION",
+  "artifact": "agentic_ai_build_documentation_pack_v3_2.md",
+  "sha256": "38b303558c7f6ed7dba889dfb8a0ab29941d43c00d88b089055de62e1cd872b6",
+  "predecessor": "agentic_ai_build_documentation_pack_v3_1.md",
+  "predecessor_sha256": "cb836db38df1426f0022edbbef26b389af34e04b07b219a75ef05573f7bd0b88",
+  "independent_review": "NOT_REVIEWED_V3_2",
+  "scope_edit_only": true
+}

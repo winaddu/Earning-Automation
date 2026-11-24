@@ -1,0 +1,19 @@
+{
+  "classification": "NON_CANONICAL_OWNER_REVIEW",
+  "files": {
+    "agentic_ai_build_documentation_pack_v3_1.md": {
+      "bytes": 32635,
+      "sha256": "cb836db38df1426f0022edbbef26b389af34e04b07b219a75ef05573f7bd0b88"
+    },
+    "agentic_ai_documentation_v3_1_review.md": {
+      "bytes": 2577,
+      "sha256": "5ab37dae3e10817cfaddd96978f570418d259700eb1d0e39353151f76065aafa"
+    },
+    "documentation_v3_1_manifest.json": {
+      "bytes": 238,
+      "sha256": "8567fbce657a359c62549d9c2b15b42555d81a3ad37ea982ec9f57e8811ac85c"
+    }
+  },
+  "canonical_original_hashes_matching": 73,
+  "runtime_tests": "NOT_RUN"
+}

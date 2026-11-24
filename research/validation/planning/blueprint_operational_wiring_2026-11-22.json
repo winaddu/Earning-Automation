@@ -1,0 +1,265 @@
+{
+  "status": "REAL_LOCAL_PROCEDURES_VERIFIED",
+  "task_id": "882caf8a-ea65-4775-8cc9-a787ad45db7d",
+  "knowledge_source_count": 3,
+  "operation": {
+    "task_id": "882caf8a-ea65-4775-8cc9-a787ad45db7d",
+    "owner_request": "Connect the saved blueprint workflow to existing research and actual task checks; no external app authorization",
+    "knowledge_hashes": {
+      "research/validation/validate_to_build_decision_contract_v1.md": "75ad5fc7df343ba5a71c13b0359f81e9d1d0dccda9c975b121256e3ae449a7a9",
+      "research/MARKET_RESEARCH_SPEC.md": "d41b82d12acba84b4d941a43f2cf885ad1e9c304eca0e55250b1d3cbc73967ef",
+      "research/validation/planning/agentic_ai_build_documentation_pack_v3_3.md": "df465b403f8c0253a6326a126458aab7246300c76786a2fe031f8868737a1c39"
+    },
+    "stages": {
+      "intake": "COMPLETE",
+      "project_memory": "COMPLETE",
+      "market_research": "CAPTURE_COMPLETE_CLAIM_REVIEW_PENDING",
+      "validation_design": "NEEDS_CANDIDATE_SPECIFIC_PROTOCOL",
+      "route_economics": "BLOCKED_MISSING_VERIFIED_INPUTS",
+      "approved_experiment": "BLOCKED_PREREQUISITES",
+      "eligibility_owner_selection": "BLOCKED_PREREQUISITES",
+      "product_build": "BLOCKED_PREREQUISITES",
+      "independent_qa": "BLOCKED_PREREQUISITES",
+      "listing_drafts": "BLOCKED_PREREQUISITES",
+      "owner_launch_review": "BLOCKED_PREREQUISITES",
+      "approved_publish": "BLOCKED_PREREQUISITES",
+      "sales_delivery_measurement": "BLOCKED_PREREQUISITES",
+      "improvement": "BLOCKED_PREREQUISITES"
+    },
+    "selected_product": null,
+    "approval": "NOT_REQUESTED",
+    "dispatch": "DISABLED_NO_ADAPTER",
+    "market_claims_verified": false,
+    "canonical_assessment": {
+      "assessments": [
+        {
+          "candidate_id": "F1",
+          "name": "Job-application pipeline and interview-prep tracker",
+          "outcome": "VALIDATE_MORE",
+          "blocking_gates": {
+            "A": "Missing gate record (G-F1-A)",
+            "B": "Missing gate record (G-F1-B)",
+            "C": "Missing gate record (G-F1-C)",
+            "D": "Missing gate record (G-F1-D)",
+            "E": "OPEN \u2014 FAIL for BUILD: hypothesis only",
+            "F": "OPEN \u2014 FAIL: UNKNOWN",
+            "G": "Missing gate record (G-F1-G)",
+            "H": "Missing gate record (G-F1-H)",
+            "I": "OPEN \u2014 FAIL for BUILD: anecdotal/snippet/partial evidence remains",
+            "J": "OPEN \u2014 FAIL: FX/payout/tax inputs incomplete"
+          },
+          "experiment_ready": false,
+          "next_validation_gates": [
+            "H",
+            "J"
+          ],
+          "gate_evidence": {},
+          "claims": [
+            {
+              "claim_id": "C-F1-01",
+              "source_id": "S-F1-01"
+            },
+            {
+              "claim_id": "C-F1-02",
+              "source_id": "S-F1-02"
+            },
+            {
+              "claim_id": "C-F1-03",
+              "source_id": "S-F1-03"
+            }
+          ]
+        },
+        {
+          "candidate_id": "F2",
+          "name": "Travel itinerary, packing, and trip-budget workbook",
+          "outcome": "VALIDATE_MORE",
+          "blocking_gates": {
+            "A": "Missing gate record (G-F2-A)",
+            "B": "Missing gate record (G-F2-B)",
+            "C": "Missing gate record (G-F2-C)",
+            "D": "Missing gate record (G-F2-D)",
+            "E": "OPEN \u2014 FAIL: hypothesis/freshness risk",
+            "F": "OPEN \u2014 FAIL: UNKNOWN",
+            "G": "Missing gate record (G-F2-G)",
+            "H": "Missing gate record (G-F2-H)",
+            "I": "OPEN \u2014 FAIL",
+            "J": "OPEN \u2014 FAIL: FX/payout/tax inputs incomplete"
+          },
+          "experiment_ready": false,
+          "next_validation_gates": [
+            "H",
+            "J"
+          ],
+          "gate_evidence": {},
+          "claims": [
+            {
+              "claim_id": "C-F2-01",
+              "source_id": "S-F2-01"
+            },
+            {
+              "claim_id": "C-F2-02",
+              "source_id": "S-F2-02"
+            },
+            {
+              "claim_id": "C-F2-03",
+              "source_id": "S-F2-03"
+            }
+          ]
+        },
+        {
+          "candidate_id": "F3",
+          "name": "Language-learning vocabulary capture and review planner",
+          "outcome": "VALIDATE_MORE",
+          "blocking_gates": {
+            "A": "Missing gate record (G-F3-A)",
+            "B": "Missing gate record (G-F3-B)",
+            "C": "Missing gate record (G-F3-C)",
+            "D": "Missing gate record (G-F3-D)",
+            "E": "OPEN \u2014 FAIL: free substitutes",
+            "F": "OPEN \u2014 FAIL: UNKNOWN",
+            "G": "Missing gate record (G-F3-G)",
+            "H": "Missing gate record (G-F3-H)",
+            "I": "OPEN \u2014 FAIL",
+            "J": "OPEN \u2014 FAIL: FX/payout/tax inputs incomplete"
+          },
+          "experiment_ready": false,
+          "next_validation_gates": [
+            "H",
+            "J"
+          ],
+          "gate_evidence": {},
+          "claims": [
+            {
+              "claim_id": "C-F3-01",
+              "source_id": "S-F3-01"
+            },
+            {
+              "claim_id": "C-F3-02",
+              "source_id": "S-F3-02"
+            },
+            {
+              "claim_id": "C-F3-03",
+              "source_id": "S-F3-03"
+            },
+            {
+              "claim_id": "C-F3-04",
+              "source_id": "S-F3-04"
+            }
+          ]
+        },
+        {
+          "candidate_id": "F4",
+          "name": "Creator media-kit, rate-card, usage-rights, and brand-pitch bundle",
+          "outcome": "VALIDATE_MORE",
+          "blocking_gates": {
+            "A": "Missing gate record (G-F4-A)",
+            "B": "Missing gate record (G-F4-B)",
+            "C": "Missing gate record (G-F4-C)",
+            "D": "Missing gate record (G-F4-D)",
+            "E": "OPEN \u2014 FAIL: crowded/differentiation unresolved",
+            "F": "OPEN \u2014 FAIL: UNKNOWN",
+            "G": "Missing gate record (G-F4-G)",
+            "H": "Missing gate record (G-F4-H)",
+            "I": "OPEN \u2014 FAIL",
+            "J": "OPEN \u2014 FAIL: FX/payout/tax inputs incomplete"
+          },
+          "experiment_ready": false,
+          "next_validation_gates": [
+            "H",
+            "J"
+          ],
+          "gate_evidence": {},
+          "claims": [
+            {
+              "claim_id": "C-F4-01",
+              "source_id": "S-F4-01"
+            },
+            {
+              "claim_id": "C-F4-02",
+              "source_id": "S-F4-02"
+            },
+            {
+              "claim_id": "C-F4-03",
+              "source_id": "S-F4-03"
+            }
+          ]
+        },
+        {
+          "candidate_id": "F5",
+          "name": "Small-business inventory, stock-level, and reorder-alert workbook",
+          "outcome": "VALIDATE_MORE",
+          "blocking_gates": {
+            "A": "Missing gate record (G-F5-A)",
+            "B": "Missing gate record (G-F5-B)",
+            "C": "Missing gate record (G-F5-C)",
+            "D": "Missing gate record (G-F5-D)",
+            "E": "OPEN \u2014 FAIL: strong substitutes",
+            "F": "OPEN \u2014 FAIL: UNKNOWN",
+            "G": "Missing gate record (G-F5-G)",
+            "H": "Missing gate record (G-F5-H)",
+            "I": "OPEN \u2014 FAIL",
+            "J": "OPEN \u2014 FAIL: FX/payout/tax inputs incomplete"
+          },
+          "experiment_ready": false,
+          "next_validation_gates": [
+            "H",
+            "J"
+          ],
+          "gate_evidence": {},
+          "claims": [
+            {
+              "claim_id": "C-F5-01",
+              "source_id": "S-F5-01"
+            },
+            {
+              "claim_id": "C-F5-02",
+              "source_id": "S-F5-02"
+            },
+            {
+              "claim_id": "C-F5-03",
+              "source_id": "S-F5-03"
+            }
+          ]
+        }
+      ],
+      "build_eligible_count": 0,
+      "product_build_handoff": null,
+      "market_research_rerun": false,
+      "verification_scope": "saved evidence replay only",
+      "freshness": "not independently reverified; canonical evidence classifications preserved",
+      "next_safe_action": "Owner review of saved outcomes and blockers; no product selected"
+    },
+    "assessment_scope": "Saved ledger candidates only; new research does not mutate or pass canonical gates",
+    "new_research": {
+      "idea": "Find promising AI-buildable digital products for small businesses. Compare simple workflow automations and downloadable tools. Check actual buyer problems, competitors, pricing and costs; follow up on missing proof and give a conditional shortlist, not guaranteed profit.",
+      "outcome": "VALIDATE_MORE",
+      "source_count": 16,
+      "missing_questions": [
+        "Evidence review unavailable; do not approve market claims."
+      ]
+    },
+    "economics": {
+      "status": "MISSING_INPUTS",
+      "missing": [
+        "price",
+        "platform_fee",
+        "processor_fee",
+        "payout_fee",
+        "fx_cost",
+        "bank_cost",
+        "per_sale_cost",
+        "tax",
+        "refund_reserve",
+        "currency",
+        "evidence_refs"
+      ],
+      "net_receipt": null
+    },
+    "status": "WAITING_EVIDENCE_AND_OWNER_SELECTION"
+  },
+  "research_rounds": 2,
+  "fallback_report": "Aakhri AI explanation nahi ban saki. Research save hai; neeche model-review ke adhure suggestions hain, verified demand nahi.\nPossible options:\n- Customer billing portal with instant payment, as advertised by Chaser. Consider if buyers pay for this workflow and integration and support costs fit the price.\n- Ready-made digital files sold as Etsy instant downloads. Consider if a specific small-business file has documented purchases at a viable price.\n- Made-to-order digital files sold on Etsy. Consider if documented buyer prices cover customization and support time.\nAbhi kya jaanchna baaki hai:\n- Which small-business segments have made documented purchases of payment-chasing tools or comparable business downloads, at what paid prices and purchase volumes?\n- Which invoice-chasing steps take the most staff time, and how much time or collection delay do businesses actually save when those steps are automated?\n- What plan and billing period correspond to Chaser\u2019s \u00a3240 figure, and which specific Etsy downloads would buyers consider comparable at their observed prices?\n- What would setup, accounting integrations, messaging, hosting, and support cost for the payment workflow, and what would Etsy fees, customization, refunds, and support cost per download order?\nAgla kadam: in missing facts ko validate karo. Product build ya sale approve nahi hui.",
+  "external_apps_added": false,
+  "notion_authorization": "NOT_COMPLETED_NOT_REQUIRED_OWNER_EXAMPLE_ONLY",
+  "security_scan": "UNAVAILABLE"
+}

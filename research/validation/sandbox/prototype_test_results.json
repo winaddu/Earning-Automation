@@ -1,0 +1,78 @@
+{
+  "formula_count": 61,
+  "expected": [
+    {
+      "sku": "ZERO-01",
+      "current": 0,
+      "reorder_point": 5.0,
+      "reorder_qty": 2,
+      "status": "REORDER",
+      "value": 0.0
+    },
+    {
+      "sku": "BELOW-01",
+      "current": 4,
+      "reorder_point": 13.428571428571429,
+      "reorder_qty": 6,
+      "status": "REORDER",
+      "value": 4.8
+    },
+    {
+      "sku": "EXACT-01",
+      "current": 10,
+      "reorder_point": 10.0,
+      "reorder_qty": 0,
+      "status": "REORDER",
+      "value": 8.0
+    },
+    {
+      "sku": "ABOVE-01",
+      "current": 20,
+      "reorder_point": 8.571428571428571,
+      "reorder_qty": 0,
+      "status": "OK",
+      "value": 60.0
+    },
+    {
+      "sku": "MISSING-01",
+      "current": 17,
+      "reorder_point": null,
+      "reorder_qty": null,
+      "status": "MISSING DATA",
+      "value": 34.0
+    },
+    {
+      "sku": "DUP-01",
+      "current": 7,
+      "reorder_point": 5.714285714285714,
+      "reorder_qty": 0,
+      "status": "OK",
+      "value": 7.0
+    },
+    {
+      "sku": "DUP-01",
+      "current": 7,
+      "reorder_point": 5.714285714285714,
+      "reorder_qty": 0,
+      "status": "OK",
+      "value": 7.0
+    },
+    {
+      "sku": "ZEROQ-01",
+      "current": 10,
+      "reorder_point": 5.0,
+      "reorder_qty": 0,
+      "status": "OK",
+      "value": 40.0
+    }
+  ],
+  "boundary_checks": {
+    "zero stock": true,
+    "below reorder": true,
+    "exact reorder": true,
+    "above reorder": true,
+    "missing optional lead time": true,
+    "duplicate-looking SKUs": true,
+    "zero quantity": true
+  }
+}

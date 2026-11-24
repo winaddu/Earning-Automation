@@ -1,0 +1,31 @@
+{
+  "sheets": [
+    "Instructions",
+    "Inventory",
+    "Dashboard"
+  ],
+  "formula_passed": 60,
+  "formula_total": 61,
+  "errors": [],
+  "boundary": {
+    "zero stock": true,
+    "below reorder": true,
+    "exact reorder": true,
+    "above reorder": true,
+    "missing optional lead time": true,
+    "duplicate-looking SKU": true,
+    "zero quantity": true
+  },
+  "boundary_passed": 7,
+  "boundary_total": 7,
+  "negative": {
+    "current_stock_zero": true,
+    "status_oversold": true,
+    "inventory_value_zero": true,
+    "reorder_qty": true
+  },
+  "negative_pass": true,
+  "dashboard": true,
+  "save_reopen": true,
+  "qa_copy": "/run/media/admin-ubuntu/BA7ECE347ECDE969/WORKSTATIONS/Hermes-Earning-Project/research/validation/sandbox/inventory_reorder_sandbox_prototype_v3_qa_copy.xlsx"
+}

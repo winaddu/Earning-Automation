@@ -1,0 +1,11 @@
+{
+  "browser_result_returned": true,
+  "request": "find highly demanding and profitable digital products which i can  sell online and earn money.",
+  "sources": 8,
+  "captured": 5,
+  "model_reply_saved": true,
+  "result": "VALIDATE_MORE",
+  "build_handoff": null,
+  "scope": "Search, live capture and model explanation exercised together. This does not independently verify demand/profit or all model claims.",
+  "screenshot": "/tmp/hermes-agent-research-checked.jpg"
+}

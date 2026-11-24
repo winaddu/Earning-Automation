@@ -1,0 +1,200 @@
+{
+  "status": "BROWSER_VERIFIED",
+  "tests_passed": 47,
+  "discovery_source_count": 8,
+  "captured_source_count": 5,
+  "inaccessible_source_count": 3,
+  "report": {
+    "idea": "Simple inventory and reorder workbook for small shops \u2014 assess alternatives, buyer pain, pricing and delivery",
+    "created_at": "2026-11-21T23:06:15.301595+00:00",
+    "sources": [
+      {
+        "id": "S1",
+        "url": "https://www.globalpayments.com/insights/unpacking-the-truth-about-retail-inventory-report",
+        "category": "demand",
+        "status": "INACCESSIBLE",
+        "reason": "HTTP 403; redirects, login and retry are not automatic"
+      },
+      {
+        "id": "S2",
+        "url": "https://www.reddit.com/r/EtsySellers/comments/1jtmy9z",
+        "category": "demand",
+        "status": "INACCESSIBLE",
+        "reason": "HTTP 301; redirects, login and retry are not automatic"
+      },
+      {
+        "url": "https://claravale.studio/products/inventory-spreadsheet",
+        "retrieved_at": "2026-11-21T23:06:12.446759+00:00",
+        "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+        "http_status": 200,
+        "publication_date": "UNKNOWN",
+        "independent_claim_review": "NOT_RUN",
+        "body_sha256": "0365e9e68b7a35c7c8918d4fb0debd937deda64fadec9cf23f4866427f2f2f42",
+        "text_sha256": "7cb82f787978c35fc611bde4ea6b5fb4601b003c894e212ef3d16e04c554b88f",
+        "category": "competition",
+        "id": "S3"
+      },
+      {
+        "id": "S4",
+        "url": "https://karoobaar.com/excel-inventory-template/",
+        "category": "competition",
+        "status": "INACCESSIBLE",
+        "reason": "[Errno 113] No route to host"
+      },
+      {
+        "url": "https://tabletemplates.com/pricing/",
+        "retrieved_at": "2026-11-21T23:06:13.401721+00:00",
+        "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+        "http_status": 200,
+        "publication_date": "UNKNOWN",
+        "independent_claim_review": "NOT_RUN",
+        "body_sha256": "639b59d464996c7088ed76f6ee80d5876a0a611f7850656d9143d9e5b3963b5f",
+        "text_sha256": "bce61970e30961753482933a83058ab807611da7393491cc619780c90836df30",
+        "category": "price",
+        "id": "S5"
+      },
+      {
+        "url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+        "retrieved_at": "2026-11-21T23:06:14.057202+00:00",
+        "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+        "http_status": 200,
+        "publication_date": "UNKNOWN",
+        "independent_claim_review": "NOT_RUN",
+        "body_sha256": "ae9ee68e4661a4c35ab857118f3666a0bbcb921c13822c1cb71484434827c5e0",
+        "text_sha256": "039c43d13c1b088fb5d2179a24607aacae236dae45ecbcf618e70465fe2eb366",
+        "category": "cost",
+        "id": "S6"
+      },
+      {
+        "url": "https://gumroad.com/pricing",
+        "retrieved_at": "2026-11-21T23:06:14.430951+00:00",
+        "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+        "http_status": 200,
+        "publication_date": "UNKNOWN",
+        "independent_claim_review": "NOT_RUN",
+        "body_sha256": "ec7a931c66210a77a369f31062225a9248bac6ec597b60bbc3490f74fbee20dd",
+        "text_sha256": "f9cb381ef2b9e82e47c4eeb003411e8a9acf77263d5e48eda29620947de7cc1d",
+        "category": "cost",
+        "id": "S7"
+      },
+      {
+        "url": "https://help.etsy.com/hc/en-gb/articles/115015628347-How-to-Manage-Your-Digital-Listings",
+        "retrieved_at": "2026-11-21T23:06:15.288704+00:00",
+        "status": "PAGE_CAPTURED_NOT_CLAIM_VERIFIED",
+        "http_status": 200,
+        "publication_date": "UNKNOWN",
+        "independent_claim_review": "NOT_RUN",
+        "body_sha256": "d2e925a2b54e3d30453073aa1a6af20471184e6239dfd9a365fb88f6489961d1",
+        "text_sha256": "a59344e3aa07c14daad5d5ba6c1b45cde383d96c4f43fd5e79126c58981370eb",
+        "category": "selling_route",
+        "id": "S8"
+      }
+    ],
+    "observations": [
+      {
+        "source_id": "S3",
+        "category": "competition",
+        "excerpt": null,
+        "finding": "",
+        "status": "NEEDS_SOURCE_REVIEW"
+      },
+      {
+        "source_id": "S5",
+        "category": "price",
+        "excerpt": null,
+        "finding": "",
+        "status": "NEEDS_SOURCE_REVIEW"
+      },
+      {
+        "source_id": "S6",
+        "category": "cost",
+        "excerpt": null,
+        "finding": "",
+        "status": "NEEDS_SOURCE_REVIEW"
+      },
+      {
+        "source_id": "S7",
+        "category": "cost",
+        "excerpt": null,
+        "finding": "",
+        "status": "NEEDS_SOURCE_REVIEW"
+      },
+      {
+        "source_id": "S8",
+        "category": "selling_route",
+        "excerpt": null,
+        "finding": "",
+        "status": "NEEDS_SOURCE_REVIEW"
+      }
+    ],
+    "discovery": {
+      "sources": [
+        {
+          "url": "https://www.globalpayments.com/insights/unpacking-the-truth-about-retail-inventory-report",
+          "category": "demand",
+          "title": "Global Payments survey on inventory problems at small and midsize retailers"
+        },
+        {
+          "url": "https://www.reddit.com/r/EtsySellers/comments/1jtmy9z",
+          "category": "demand",
+          "title": "Vintage sellers discuss manual inventory tracking"
+        },
+        {
+          "url": "https://claravale.studio/products/inventory-spreadsheet",
+          "category": "competition",
+          "title": "Clara Vale Studio inventory spreadsheet and reorder tracker for Excel and Google Sheets"
+        },
+        {
+          "url": "https://karoobaar.com/excel-inventory-template/",
+          "category": "competition",
+          "title": "Karoobaar free inventory template with reorder thresholds"
+        },
+        {
+          "url": "https://tabletemplates.com/pricing/",
+          "category": "price",
+          "title": "TableTemplates official pricing for its small-business inventory tracker"
+        },
+        {
+          "url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
+          "category": "cost",
+          "title": "Etsy seller fees, including listing, transaction, and payment processing fees"
+        },
+        {
+          "url": "https://gumroad.com/pricing",
+          "category": "cost",
+          "title": "Gumroad fees for direct sales and Discover marketplace sales"
+        },
+        {
+          "url": "https://help.etsy.com/hc/en-gb/articles/115015628347-How-to-Manage-Your-Digital-Listings",
+          "category": "selling_route",
+          "title": "Etsy seller documentation for instant and made-to-order digital downloads"
+        }
+      ],
+      "limitations": "Search results are discovery leads. The survey and seller discussion identify inventory problems. Demand for this specific workbook, willingness to pay, and sales volume remain unverified. Published prices and platform fees may change or vary by location. Total operating costs are unknown.",
+      "status": "SEARCH_LEADS_NOT_VERIFIED",
+      "provider": "owner_local_codex_web_search"
+    },
+    "missing_reviewed_categories": [
+      "competition",
+      "cost",
+      "demand",
+      "price",
+      "selling_route"
+    ],
+    "outcome": "VALIDATE_MORE",
+    "build_handoff": null,
+    "external_actions_enabled": false,
+    "blockers": [
+      "Captured pages and exact quotes do not prove buyer demand, sales or profit.",
+      "Independent claim review and the canonical decision gates still required.",
+      "No product selection, build or launch authority is granted."
+    ]
+  },
+  "security_scan": "UNAVAILABLE_HAWK_NOT_INSTALLED",
+  "remaining": [
+    "Independent claim/demand verification",
+    "Product build executor",
+    "Payments/posting/delivery",
+    "Hosting"
+  ]
+}
