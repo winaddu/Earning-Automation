@@ -13,6 +13,7 @@ On 25 November 2026, the local curated project contained 157 portable files. Eve
 - `research/` specifications, reports, evidence, validation records, ledgers, and workbook prototypes.
 - `products/invoice-followup-checker/` source, tests, CSV fixture, reports, receipts, and release ZIP.
 - This migration/handoff documentation and environment template.
+- A non-secret summary of the excluded local runtime database.
 
 ## Intentionally excluded from GitHub
 
@@ -25,6 +26,8 @@ On 25 November 2026, the local curated project contained 157 portable files. Eve
 | Root `Jama/` empty directories | Git does not preserve empty folders; no portable content |
 | Shared Ollama model store | External shared resource, not project-owned and too large/sensitive to migrate |
 | ChatGPT/Codex credentials and cookies | Secrets; must never be exported |
+
+The raw runtime database was summarized in `docs/LOCAL_RUNTIME_SUMMARY.md` before cleanup; full message bodies and session-linked state were deliberately not uploaded.
 
 ## Rebuild notes
 
