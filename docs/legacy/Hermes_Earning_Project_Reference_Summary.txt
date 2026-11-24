@@ -1,0 +1,143 @@
+HERMES EARNING PROJECT — REFERENCE SUMMARY
+
+Purpose
+This text document consolidates the supplied references into a practical continuation summary for the Hermes Earning Project. It is intentionally conservative: findings that were later audited or corrected are presented with those corrections rather than as final truth.
+
+1. Project goal and working method
+The project goal is to build an end-to-end AI-assisted earning system around Hermes Agent, covering market research, opportunity validation, product/service selection, product creation, quality control, human approval, selling/listing, marketing, performance analysis, and improvement.
+
+The working method is strict guided execution: continue from verified checkpoints, do not restart completed work without a reason, perform one actionable step at a time, verify the actual output, and troubleshoot the current result before moving on.
+
+2. Early learning and agent architecture
+The full conversation began as guided learning about AI agents, agentic AI, automation, workflows, tools, plugins, and skills. The project then shifted from conceptual learning into a practical build: Hermes became the intended orchestrator for a digital-product earning system.
+
+The intended architecture evolved toward specialized roles such as Market Researcher, Opportunity Analyst, Product Builder, Quality Controller, Listing/SEO Agent, Marketing Agent, and Analytics Agent, with human approval before consequential actions.
+
+3. Hermes project foundation
+The Hermes workspace was established around Hermes-Earning-Project. Project context and research structure were created so work could persist across sessions. The operating rule became: do not let model/provider troubleshooting become an endless side quest when the business workflow can continue with an available model.
+
+The references record model/provider experimentation with local Ollama models, ChatGPT/Codex, and Google AI. Nous Portal was disconnected. Local Qwen and Granite models were investigated, while ChatGPT/Codex was used for heavier agentic work. Google AI/Gemini was explored as a fallback, but rate limiting interrupted longer tool-heavy turns.
+
+4. Initial demand research and its correction
+An early demand-intelligence pilot investigated eight customer-problem candidates. It initially reported six as STRONG and two as MODERATE, but a later evidence audit materially reduced confidence.
+
+The audit reviewed 48 important claims and returned PASS_WITH_GAPS:
+- VERIFIED_CURRENT: 14
+- VERIFIED_BUT_OLD: 2
+- PARTIAL_SUPPORT: 16
+- SECONDARY_ONLY: 0
+- INACCESSIBLE: 5
+- CONTRADICTED: 2
+- UNSUPPORTED: 9
+
+The audit-adjusted scores were:
+- Invoice/payment-follow-up tracking: 23/35 — VALIDATE FURTHER
+- Meal-plan-to-categorized-grocery workflows: 20/35 — VALIDATE FURTHER
+- Client onboarding/project-start coordination: 17/35 — VALIDATE FURTHER
+
+No candidate received SHORTLIST. This became an important lesson: an initial STRONG label must not survive automatically when later source-level auditing weakens the evidence.
+
+5. Earning-channel research
+A separate earning-channel research effort investigated global freelance/service platforms, India/domestic channels, digital-product selling channels, and legal reselling/licensing models.
+
+A later evidence audit covered 24 unique channels/models and 130 important claims. The results were:
+- VERIFIED_CURRENT: 48
+- VERIFIED_BUT_OLD: 8
+- PARTIAL_SUPPORT: 50
+- SECONDARY_ONLY: 0
+- INACCESSIBLE: 3
+- CONTRADICTED: 7
+- UNSUPPORTED: 14
+
+The overall audit result was PASS_WITH_GAPS. No channel was fully cleared as CONFIRMED_START_NOW from public evidence alone.
+
+Important corrections included:
+- Internshala should not be treated as a freelance-service marketplace; its role is employment/internship oriented in the audited evidence.
+- Etsy was treated as blocked for the owner’s no-GSTIN phase in the audited India seller evidence.
+- Gumroad, Payhip/Razorpay, Lemon Squeezy, Creative Market, Ko-fi, Instamojo, and other channels each retained specific verification gaps around onboarding, KYC, payout, fees, or India-specific requirements.
+- Legal PLR/reselling paths remained high-risk or insufficiently verified because product licenses, marketplace policies, provenance, and India payment/tax readiness can differ.
+
+6. Scope correction: digital products only for the Market Research automation
+The conversation later identified scope drift. Meal/grocery, invoice-follow-up, and other service-oriented candidates were not appropriate as final digital-product finalists for the core automation goal.
+
+The direction was corrected to DIGITAL-PRODUCTS-ONLY for the reusable Market Research automation.
+
+The desired research engine became:
+- Demand & Trends subagent
+- Marketplace & Competitor Intelligence subagent
+- Buyer Pain & Buying Intent subagent
+- Pricing, Costs, India-to-World Feasibility, and Unit-Economics subagent
+- Parent cross-check and evidence audit
+- Candidate scoring and BUILD/VALIDATE/REJECT decision
+
+The final research report must distinguish verified facts, evidence-backed inferences, scenarios, and unknowns. It must not invent demand, search volume, sales, conversion, revenue, or profit.
+
+7. Product validation and spreadsheet prototype
+The project later focused on a small-business inventory/reorder workbook as a validation candidate. A sandbox XLSX prototype was tested rather than immediately treated as a sellable final product.
+
+Recorded QA state included:
+- OOXML structure valid
+- XML/relationships valid
+- Formula tests: 61/61 at an earlier checkpoint
+- Boundary tests: 7/7
+- No circular references detected
+- LibreOffice environment repaired so the workbook could load/convert
+- Google Sheets application testing recorded as completed on the revised prototype
+
+A later negative-stock validation created a v3 sandbox prototype. The selected rule preserved oversold information while clamping displayed Current Stock to zero, preventing negative Inventory Value, and flagging Reorder Status as OVERSOLD.
+
+Negative-stock validation results included:
+- Negative-stock test: PASS
+- Formula regression: 60/61 because one pre-existing fixture expected blank while the application value was 0
+- Boundary tests: 7/7
+- LibreOffice load: PASS
+- Dashboard regression: PASS
+- Temporary XLSX save/reopen: PASS
+- BLOCKER defects: 0
+- MAJOR defects: 0
+- MINOR defect: 1, concerning whether missing-data reorder quantity should be blank or zero in the regression specification
+- Prototype feasibility: PASS
+- QA feasibility: PASS
+- Updated validator decision: VALIDATE_FURTHER
+
+Remaining validation items included separate Google Sheets testing of v3, Microsoft Excel testing, buyer-validated differentiation, India-to-world route/KYC/tax treatment, and payout/FX/unit-economics verification.
+
+8. Gemini and provider troubleshooting lesson
+The Gemini troubleshooting reference records that Google AI Studio’s API key was already configured and the base URL override was left blank. A deprecated model selection caused a 404 for gemini-2.5-pro, after which the model was switched in the same Hermes session.
+
+Gemini did reach Hermes tools, but the run hit Google AI Studio rate limits. The important operational lesson was to verify partial side effects before retrying an interrupted tool-heavy turn, because a failed turn may already have created files or executed actions.
+
+A practical provider hierarchy emerged in the conversation:
+- ChatGPT/Codex for heavier agentic work
+- Gemini Flash Lite as a fallback/light-task option when quota allows
+- Local Ollama/Granite for lightweight local fallback work
+
+9. OneDrive reference
+The supplied OneDrive reference states that OneDrive provides cloud storage, cross-device access, PC folder backup, Office for the web integration, sharing/collaboration, mobile photo backup, scanning, and security features. It also states 5 GB of free storage, while Microsoft 365 plans can provide 1 TB.
+
+For this Hermes project, the OneDrive reference is contextual rather than part of the validated market-research evidence.
+
+10. Key lessons to preserve
+- Evidence audit overrides optimistic first-pass research.
+- VALIDATE FURTHER is not SHORTLIST and not BUILD.
+- Listings are not proof of sales or profitability.
+- Platform availability is not the same as owner eligibility, payout eligibility, or tax readiness.
+- Missing evidence must remain unknown rather than being converted into zero or a favorable assumption.
+- Product prototypes should be tested with synthetic data before being treated as commercial products.
+- One actionable step at a time is the preferred execution style.
+- Do not restart market research from zero when the immediate blocker is product QA, compatibility, or a specific validation gap.
+
+11. Current continuation checkpoint
+The latest supplied project state supports continuing from the inventory/reorder workbook validation path rather than restarting discovery.
+
+The v3 sandbox prototype has passed the negative-stock rule test, LibreOffice load, dashboard regression, and save/reopen checks. The next logical validation item documented in the conversation is separate Google Sheets testing of the v3 workbook, while Microsoft Excel compatibility and business-side India-to-world/unit-economics evidence remain unresolved.
+
+12. Reference notes
+Primary project references used for this summary:
+- Hermes_Earning_Project_Page_Ready_Summary.docx
+- FUL CHAT.pdf
+- Skip to main content.txt
+- Getting started with OneDrive.pdf
+- GGGGuided Learning Introduction.docx (contains only an error-style placeholder and contributes no substantive project detail)
+
+This summary intentionally preserves audit corrections and avoids turning unresolved items into final conclusions.
