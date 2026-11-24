@@ -17,7 +17,8 @@ Private, evidence-first automation workspace for researching, validating, buildi
 2. Read [connections and setup](docs/CONNECTIONS.md).
 3. Read [chat-derived context](docs/CHAT_CONTEXT_INDEX.md).
 4. Read [resource manifest](docs/RESOURCE_MANIFEST.md).
-5. Use [all external evidence links](docs/ALL_EXTERNAL_LINKS.md) as historical leads that must be rechecked.
+5. Read [tools, platforms, and connection references](docs/TOOLS_AND_PLATFORM_REFERENCES.md).
+6. Use [all external evidence links](docs/ALL_EXTERNAL_LINKS.md) as historical leads that must be rechecked.
 
 ## Run locally
 
